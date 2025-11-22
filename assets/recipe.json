@@ -1,0 +1,29 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "title": "Chicken Biryani",
+      "ingredients": ["Chicken", "Basmati Rice", "Spices"]
+    },
+    {
+      "id": 2,
+      "title": "Pasta Penne",
+      "ingredients": ["Penne Pasta", "Tomato Sauce", "Garlic", "Parmesan", "Basil"]
+    },
+    {
+      "id": 3,
+      "title": "Paneer Masala",
+      "ingredients": ["Paneer", "Onion", "Tomato", "Ginger-Garlic Paste", "Cream"]
+    },
+    {
+      "id": 4,
+      "title": "Vegetable Stir Fry",
+      "ingredients": ["Broccoli", "Carrots", "Bell Peppers", "Soy Sauce", "Ginger", "Garlic"]
+    },
+    {
+      "id": 5,
+      "title": "Chocolate Lava Cake",
+      "ingredients": ["Dark Chocolate", "Butter", "Eggs", "Sugar", "Flour", "Cocoa Powder"]
+    }
+  ]
+}
